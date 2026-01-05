@@ -9,6 +9,7 @@ document.addEventListener('DOMContentLoaded', () => {
     initSmoothScroll();
     initProcessAnimation();
     initServiceModal();
+    initScrollReveal();
 });
 
 /**
@@ -194,4 +195,43 @@ function initSmoothScroll() {
             }
         });
     });
+}
+
+/**
+ * Scroll Reveal - Dynamic Scroll Response
+ */
+function initScrollReveal() {
+    const revealElements = document.querySelectorAll('.reveal-on-scroll');
+
+    function handleReveal() {
+        const viewportHeight = window.innerHeight;
+
+        revealElements.forEach(el => {
+            const rect = el.getBoundingClientRect();
+            const elementTop = rect.top;
+
+            // Animation range: start reveal when top enters viewport, 
+            // complete reveal when it reaches 20% of viewport height from bottom
+            const startPoint = viewportHeight;
+            const endPoint = viewportHeight * 0.8;
+
+            let progress = (startPoint - elementTop) / (startPoint - endPoint);
+            progress = Math.max(0, Math.min(1, progress));
+
+            // Set CSS variables for real-time CSS transition/mapping
+            el.style.setProperty('--reveal-opacity', progress);
+            el.style.setProperty('--reveal-progress', progress);
+
+            // Add a class for state-based styling if needed
+            if (progress > 0) {
+                el.classList.add('reveal-active');
+            } else {
+                el.classList.remove('reveal-active');
+            }
+        });
+    }
+
+    window.addEventListener('scroll', handleReveal, { passive: true });
+    window.addEventListener('resize', handleReveal);
+    handleReveal(); // Initial check
 }
