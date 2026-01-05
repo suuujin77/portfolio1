@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="IP STRATEGY 전문 변리사에게 실질적인 비즈니스 IP 전략 상담을 신청하십시오.">
+    <title>IP STRATEGY | 상담신청</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Noto+Sans+KR:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="sub-page bg-beige">
+    <!-- SUB-PAGE HERO (Contact) -->
+    <section class="sub-hero contact-hero">
+        <div class="hero-overlay" style="opacity: 0.6;"></div>
+
+        <header class="header">
+            <a href="index.html" class="logo">IP STRATEGY</a>
+            <nav class="nav">
+                <a href="about.html">소개</a>
+                <a href="team.html">전문가</a>
+                <a href="services.html">서비스</a>
+                <a href="cases.html">사례</a>
+                <a href="contact.html" class="active">상담신청</a>
+            </nav>
+            <a href="contact.html" class="btn-header">상담 신청</a>
+            <button class="mobile-toggle" aria-label="메뉴">
+                <span></span><span></span>
+            </button>
+        </header>
+
+        <div class="hero-content center">
+            <h1 class="hero-title">상담 신청</h1>
+            <p class="hero-subtitle">귀사의 소중한 아이디어가 권리가 될 수 있도록 최상의 전략을 제안합니다.</p>
+        </div>
+
+        <div class="hero-curve">
+            <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+                <path d="M0,120 C360,20 1080,20 1440,120 L1440,120 L0,120 Z" fill="var(--color-beige)" />
+            </svg>
+        </div>
+    </section>
+
+    <!-- CONTACT FORM SECTION -->
+    <section class="section-contact-form">
+        <div class="container-form">
+            <div class="contact-form-header">
+                <span class="form-label">Consultation</span>
+                <h2 class="form-heading">상담 신청 정보 입력</h2>
+            </div>
+            <div class="contact-grid">
+                <!-- Form Area -->
+                <div class="contact-form-card">
+                    <form action="#" method="POST" class="ip-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">성함/담당자명</label>
+                                <input type="text" id="name" name="name" placeholder="성함을 입력해주세요" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="company">회사/기관명</label>
+                                <input type="text" id="company" name="company" placeholder="회사명을 입력해주세요(필요 시)">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">이메일</label>
+                                <input type="email" id="email" name="email" placeholder="email@example.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">연락처</label>
+                                <input type="tel" id="phone" name="phone" placeholder="010-0000-0000" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="category">상담 분야</label>
+                            <select id="category" name="category" required>
+                                <option value="" disabled selected>상담 분야를 선택해주세요</option>
+                                <option value="patent">특허 / 실용신안</option>
+                                <option value="trademark">상표 / 브랜드</option>
+                                <option value="design">디자인</option>
+                                <option value="global">해외 출원</option>
+                                <option value="dispute">분쟁 / 심판 / 소송</option>
+                                <option value="other">기타</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">문의 내용</label>
+                            <textarea id="message" name="message" rows="6"
+                                placeholder="문의하실 내용을 상세히 적어주시면 더 정확한 상담이 가능합니다." required></textarea>
+                        </div>
+
+                        <div class="form-policy">
+                            <label class="checkbox-container">
+                                <input type="checkbox" required>
+                                <span class="checkmark"></span>
+                                <span class="policy-text">개인정보 수집 및 이용에 동의합니다.</span>
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn-form-submit">상담 예약하기</button>
+                    </form>
+                </div>
+
+                <!-- Info Area -->
+                <div class="contact-info-panel">
+                    <div class="info-block">
+                        <h4>Contact Info</h4>
+                        <div class="info-item">
+                            <span class="icon">📞</span>
+                            <div class="text">
+                                <label>대표 번호</label>
+                                <p>02-1234-5678</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <span class="icon">📧</span>
+                            <div class="text">
+                                <label>이메일</label>
+                                <p>contact@ipstrategy.kr</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <span class="icon">📍</span>
+                            <div class="text">
+                                <label>오시는 길</label>
+                                <p>서울특별시 강남구 테헤란로 123, 10층 (역삼역 2번 출구)</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="info-block">
+                        <h4>Business Hours</h4>
+                        <div class="info-item">
+                            <span class="icon">⏰</span>
+                            <div class="text">
+                                <label>운영 시간</label>
+                                <p>평일 09:00 - 18:00</p>
+                                <p class="sub">* 주말 및 공휴일 휴무</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DIRECTIONS SECTION -->
+    <section class="section-directions">
+        <div class="directions-container">
+            <div class="contact-form-header">
+                <span class="form-label">Location</span>
+                <h2 class="form-heading">오시는 길</h2>
+            </div>
+            <div class="directions-map">
+                <div class="map-overlay">
+                    <span>Google Maps Placeholder</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <!-- ... (same footer) ... -->
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <span class="logo">IP STRATEGY</span>
+                <p>서울특별시 강남구 테헤란로 123, 10층</p>
+            </div>
+            <div class="footer-links">
+                <a href="#">개인정보처리방침</a>
+                <a href="#">이용약관</a>
+            </div>
+        </div>
+        <p class="copyright">© 2026 IP STRATEGY. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
